@@ -1,0 +1,11 @@
+﻿<Window x:Class="TestApp.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Тест по знаниям" Height="350" Width="525" Background="Tan">
+    <Grid Margin="10" >
+        <TextBlock x:Name="QuestionText" FontSize="16" TextWrapping="Wrap" Margin="0,0,0,20"/>
+        <StackPanel x:Name="AnswersPanel" VerticalAlignment="Top" Margin="0,50,0,0"/>
+        <Button x:Name="NextButton" Content="Следующий вопрос" Width="150" Height="30" HorizontalAlignment="Right" VerticalAlignment="Bottom" Margin="0,0,0,10" Click="NextButton_Click"/>
+        <TextBlock x:Name="ResultText" FontSize="16" HorizontalAlignment="Center" VerticalAlignment="Center" Visibility="Collapsed"/>
+    </Grid>
+</Window>
